@@ -10,7 +10,7 @@ current: false
 description: >-
   Processed and reconciled over $1M in financial transactions including
   deposits, withdrawals, transfers, and bill payments, while maintaining
-  accuracy and compliance with banking procedures. To Build on CRM, I delivered
+  accuracy and compliance with banking procedures. To build CRM, I delivered
   personalized customer service by assessing financial needs, recommending
   appropriate banking solutions, resolving account inquiries, and maintaining
   confidentiality. Additionally supported daily branch operations through
